@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Laboratório Web</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #A9A9A9, #FF0000);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(to right, #B22222, #696969);
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.2);
+        }
+
+        img {
+            width: 200px;
+            border-radius: 8px;
+        }
+
+        a {
+            color: #1f4e79;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        button {
+            background-color: #1f4e79;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #163a5c;
+        }
+
+        footer {
+            background-color: #1f4e79;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+
+</head>
+<body>
+
+<header>
+    <h1>Laboratório Web</h1>
+    <p>Exemplo de página com HTML e CSS</p>
+</header>
+
+<main>
+
+    <div class="card">
+        <h2>Sobre o aluno</h2>
+        <p>Nome: Gabriel Pereira</p>
+        <p>Turma: 301</p>
+        <p>Data: 25 / 02 / 2026</p>
+    </div>
+
+    <div class="card">
+        <h2>Passatempos e coisas favoritas</h2>
+        <ul>
+            <li>Tênis de Mesa </li>
+            <li>Futebol</li>
+            <li>Audi R8 V10 Plus</li>
+            <li>Escrever</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Imagem de exemplo</h2>
+        <img src="https://revistapesquisa.fapesp.br/wp-content/uploads/2025/04/RPF-futebol-chute-2025-04-1140.jpg">
+          <img src="https://uploads.audi-mediacenter.com/system/production/media/1496/images/aa51d0827491ca829fa246943c5ce2d2c19fac29/R8150102_web_2880.jpg?1698172570">
+    <img src="https://www.infoescola.com/wp-content/uploads/2013/01/t%C3%AAnis-de-mesa_340048448.jpg">
+    </div>
+
+    <div class="card">
+        <h2>Abrir site da Confederação Mineira de Tênis de Mesa(CBTM)</h2>
+        <p>
+            <a href="https://www.cbtm.org.br" target="_blank">
+                Abrir a CBTM
+            </a>
+        </p>
+    </div>
+
+    <div class="button">
+        <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFsgh0pnedQKz2VJEm81vFkZmzDc5jO_PGNg&s">
+  <button type="button">Ver Imagem</button>
+</a>
+    </div>
+
+</main>
+
+<footer>
+    Página criada no Laboratório Web
+</footer>
+
+<script>
+    function mostrarMensagem() {
+        document.getElementById("mensagem").innerHTML =
+        "Parabéns! Você executou um comando usando JavaScript.";
+    }
+</script>
+
+</body>
+</html>
